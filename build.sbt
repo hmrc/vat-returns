@@ -44,7 +44,7 @@ lazy val coverageSettings: Seq[Setting[?]] = {
 }
 
 val playVersion      = "play-30"
-val bootstrapVersion = "10.1.0"
+val bootstrapVersion = "10.9.0"
 
 val compile = Seq(
   "uk.gov.hmrc" %% s"bootstrap-backend-$playVersion" % bootstrapVersion
@@ -65,7 +65,7 @@ lazy val microservice = Project(appName, file("."))
   .settings(defaultSettings() *)
   .settings(majorVersion := 0)
   .settings(
-    scalaVersion := "2.13.16",
+    scalaVersion := "2.13.18",
     libraryDependencies ++= appDependencies,
     retrieveManaged := true,
     routesImport += "binders.VatReturnsBinders._",
